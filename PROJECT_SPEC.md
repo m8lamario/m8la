@@ -2,7 +2,7 @@
 
 ## 🧠 Overview
 
-Portfolio web di **Mario Mottola (M8LA)** — Full-stack Developer, 17 anni, Brescia.
+Portfolio web di **Mario Mottola (M8LA)** — Full-stack Developer, 18 anni, Brescia.
 Esperienza immersiva single-page con sfondo interattivo a griglia di quadrati, scroll fluido e design futuristico.
 
 ---
@@ -19,7 +19,7 @@ Esperienza immersiva single-page con sfondo interattivo a griglia di quadrati, s
 
 ### Profilo / Bio
 
-> Sono Mario Mottola, studente di 17 anni appassionato di sviluppo web e tecnologia.
+> Sono Mario Mottola, studente di 18 anni appassionato di sviluppo web e tecnologia.
 > Mi piace progettare e realizzare soluzioni software funzionali, curate nei dettagli e orientate all'efficienza.
 > Sono una persona curiosa, determinata e interessata anche al mondo dell'intelligenza artificiale.
 > Programmo spesso con la musica in sottofondo, che fa parte del mio processo creativo.

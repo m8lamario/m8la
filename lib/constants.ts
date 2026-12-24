@@ -39,7 +39,7 @@ export interface ContactLink {
 }
 
 // --- Bio ---
-export const BIO = `Sono Mario Mottola, studente di 17 anni appassionato di sviluppo web e tecnologia.
+export const BIO = `Sono Mario Mottola, studente di 18 anni appassionato di sviluppo web e tecnologia.
 Mi piace progettare e realizzare soluzioni software funzionali, curate nei dettagli e orientate all'efficienza.
 Sono una persona curiosa, determinata e interessata anche al mondo dell'intelligenza artificiale.
 Programmo spesso con la musica in sottofondo, che fa parte del mio processo creativo.`;

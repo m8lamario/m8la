@@ -165,7 +165,7 @@ export default function About() {
               transition={{ duration: 0.5, delay: 0.7 }}
             >
               <span className={styles.factValue}>
-                <AnimatedCounter end={17} isActive={isInView} />
+                <AnimatedCounter end={18} isActive={isInView} />
               </span>
               <span className={styles.factLabel}>anni</span>
               <div className={styles.factGlow} />
